@@ -1,23 +1,95 @@
-## Hi, I'm Arangan Rishikesh 👋
+<h1 align="center">Hi, I'm Arangan Rishikesh 👋</h1>
 
-Power systems engineer in Manchester, UK. I work on HV/EHV substation and cable design, and I build free, open-source tools in the gaps I run into: power-systems data first, plus a few everyday utilities.
+<p align="center">
+  <b>Power systems engineer</b> · Manchester, UK<br>
+  HV/EHV substations and cables by day, open-source tools for engineers by night.
+</p>
 
-**Tools I use at work:** PowerFactory · IPSA · PSCAD · CYMCAP · MATLAB · Python
+<p align="center">
+  <a href="https://linkedin.com/in/aranganrishikesh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+</p>
 
-### Projects
+---
 
-| Project | What it does |
-|---|---|
-| ⚡ [**ltds-check**](https://github.com/aranganrishikesh/ltds-check) | Engineering checks for the GB LTDS network models that DNOs publish in CIM: switchgear fault duty by substation, demand headroom, fault levels and data-quality problems. Python library and CLI. |
-| ✍️ [**Plainproof**](https://github.com/aranganrishikesh/plainproof) | Offline grammar and style checker for Windows. Your writing never leaves your PC. |
-| 🎬 [**FlowCapture**](https://github.com/aranganrishikesh/FlowCapture) | Record a browser task once and get a step-by-step guide with screenshots. Export to PDF, HTML or Markdown, 100% local. |
-| ⬇️ [**ADM**](https://github.com/aranganrishikesh/art-download-manager) | Fast, resumable download manager for Windows with a browser extension and built-in BitTorrent. One small .exe, written in Go. |
+### ⚡ About me
 
-### Now
+- 🏗️ I design **HV/EHV substations and cable systems** in the UK: fault levels, cable ratings and sizing, and network studies.
+- 🛠️ I build **free, open-source tools** where I run into gaps. Power-systems data comes first, plus a few everyday utilities I wanted to exist.
+- 🔭 Right now I'm working on **ltds-check**, which checks the GB LTDS network models that DNOs publish in CIM.
+- 🤝 If you work with LTDS or CIM data, at a DNO or on connections and studies, I'd love your feedback.
 
-- Working on **ltds-check**: a visual report, support for more DNOs' LTDS data, and a version that runs in the browser (drop in a zip, nothing to install).
-- If you work with LTDS or CIM data at a DNO, or you use it for connections or studies, I'd love your feedback. [Open an issue](https://github.com/aranganrishikesh/ltds-check/issues).
+### 🧰 Engineering tools
 
-### Contact
+![PowerFactory](https://img.shields.io/badge/DIgSILENT_PowerFactory-1F4E79?style=flat-square)
+![ETAP](https://img.shields.io/badge/ETAP-0B6E4F?style=flat-square)
+![IPSA](https://img.shields.io/badge/IPSA-5B2C83?style=flat-square)
+![PSCAD](https://img.shields.io/badge/PSCAD-B03A2E?style=flat-square)
+![CYMCAP](https://img.shields.io/badge/CYMCAP-1A7F8E?style=flat-square)
+![Cabelizer](https://img.shields.io/badge/Cabelizer-D35400?style=flat-square)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-C0392B?style=flat-square)
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square)
+![LabVIEW](https://img.shields.io/badge/LabVIEW-F1C40F?style=flat-square)
 
-[LinkedIn](https://linkedin.com/in/aranganrishikesh) · reach.art.dev@gmail.com
+### 💻 Code
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### 🚀 Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/aranganrishikesh/ltds-check">ltds-check</a></h3>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/github/v/tag/aranganrishikesh/ltds-check?style=flat-square&label=version&sort=semver" alt="version">
+      <img src="https://img.shields.io/badge/licence-MIT-green?style=flat-square" alt="MIT">
+      <p>Engineering checks for the GB <b>LTDS</b> network models that DNOs publish in CIM. Point it at a download and get switchgear fault duty by substation, demand headroom, fault levels and data-quality problems.</p>
+      <sub>🔌 For network planners, connections engineers and anyone using LTDS data</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✍️ <a href="https://github.com/aranganrishikesh/plainproof">Plainproof</a></h3>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+      <img src="https://img.shields.io/github/v/tag/aranganrishikesh/plainproof?style=flat-square&label=version&sort=semver" alt="version">
+      <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square" alt="Windows">
+      <p>An offline grammar and style checker for Windows. Its own rules and language model run on your PC, so your writing never leaves it. Supports US, UK, Canadian, Australian and Indian English.</p>
+      <sub>🔒 Private by design: no account, no cloud</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎬 <a href="https://github.com/aranganrishikesh/FlowCapture">FlowCapture</a></h3>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/github/v/tag/aranganrishikesh/FlowCapture?style=flat-square&label=version&sort=semver" alt="version">
+      <img src="https://img.shields.io/badge/licence-MIT-green?style=flat-square" alt="MIT">
+      <p>Record a browser task once and get a step-by-step guide with screenshots. Annotate it, blur sensitive data, and export to PDF, HTML or Markdown.</p>
+      <sub>📝 Turns any workflow into an SOP in minutes, 100% local</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⬇️ <a href="https://github.com/aranganrishikesh/art-download-manager">ADM</a></h3>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+      <img src="https://img.shields.io/github/v/tag/aranganrishikesh/art-download-manager?style=flat-square&label=version&sort=semver" alt="version">
+      <img src="https://img.shields.io/badge/licence-MIT-green?style=flat-square" alt="MIT">
+      <p>A fast, resumable download manager for Windows. It uses up to 32 connections, has a browser extension that grabs web video (HLS/DASH), and includes built-in BitTorrent.</p>
+      <sub>📦 One small .exe with no dependencies</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🗺️ What's next
+
+- [ ] **ltds-check in the browser:** drop in a zip and get the report, with nothing to install
+- [ ] Support for every DNO's LTDS CIM data as it's published (UKPN, SSEN, SPEN, ENWL, NPg)
+- [ ] Export to **pandapower**, so you can run your own studies from the published models
+
+<p align="center">
+  <sub>Found a bug or have an idea? Open an issue on any of the repos. ⭐ Stars help other engineers find these tools.</sub>
+</p>
