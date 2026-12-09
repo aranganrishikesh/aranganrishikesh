@@ -1,0 +1,47 @@
+# Refreshes assets/repos.json (version, stars, last push for each tool) once a day,
+# so the site doesn't call the GitHub API from every visitor's browser.
+name: Refresh repo details
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/repo-meta.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch repo details
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repos='{}'
+          for repo in ltds-check plainproof FlowCapture art-download-manager; do
+            meta=$(gh api "repos/aranganrishikesh/$repo" --jq '{stars: .stargazers_count, pushed: .pushed_at}')
+            tag=$(gh api "repos/aranganrishikesh/$repo/releases/latest" --jq '.tag_name // ""' 2>/dev/null) || tag=""
+            repos=$(jq --arg r "$repo" --arg t "$tag" --argjson m "$meta" \
+              '.[$r] = ($m + {version: (if $t == "" then null else $t end)})' <<<"$repos")
+          done
+          jq -n --argjson repos "$repos" '{repos: $repos}' > assets/repos.json
+          cat assets/repos.json
+
+      - name: Commit if anything changed
+        run: |
+          git add assets/repos.json
+          if git diff --cached --quiet; then
+            echo "No change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh repo details"
+          git push

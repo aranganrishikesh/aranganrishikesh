@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://aranganrishikesh.github.io"><img src="https://img.shields.io/badge/Website-aranganrishikesh.github.io-F2A900?style=for-the-badge&labelColor=18211F" alt="Website"></a>
   <a href="https://linkedin.com/in/aranganrishikesh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 </p>
 
@@ -20,15 +21,7 @@
 
 ### 🧰 Engineering tools
 
-![PowerFactory](https://img.shields.io/badge/DIgSILENT_PowerFactory-1F4E79?style=flat-square)
-![ETAP](https://img.shields.io/badge/ETAP-0B6E4F?style=flat-square)
-![IPSA](https://img.shields.io/badge/IPSA-5B2C83?style=flat-square)
-![PSCAD](https://img.shields.io/badge/PSCAD-B03A2E?style=flat-square)
-![CYMCAP](https://img.shields.io/badge/CYMCAP-1A7F8E?style=flat-square)
-![Cabelizer](https://img.shields.io/badge/Cabelizer-D35400?style=flat-square)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-C0392B?style=flat-square)
-![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square)
-![LabVIEW](https://img.shields.io/badge/LabVIEW-F1C40F?style=flat-square)
+PowerFactory · ETAP · IPSA · PSCAD · CYMCAP · Cabelizer · AutoCAD · DIALux · StrikeRisk · MATLAB · LabVIEW
 
 ### 💻 Code
 
@@ -58,6 +51,7 @@
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
       <img src="https://img.shields.io/github/v/tag/aranganrishikesh/plainproof?style=flat-square&label=version&sort=semver" alt="version">
       <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square" alt="Windows">
+      <img src="https://img.shields.io/badge/licence-MIT-green?style=flat-square" alt="MIT">
       <p>An offline grammar and style checker for Windows. Its own rules and language model run on your PC, so your writing never leaves it. Supports US, UK, Canadian, Australian and Indian English.</p>
       <sub>🔒 Private by design: no account, no cloud</sub>
     </td>
@@ -88,6 +82,7 @@
 
 - [ ] **ltds-check in the browser:** drop in a zip and get the report, with nothing to install
 - [ ] Support for every DNO's LTDS CIM data as it's published (UKPN, SSEN, SPEN, ENWL, NPg)
+- [ ] `pip install ltds-check`: publish it on PyPI
 - [ ] Export to **pandapower**, so you can run your own studies from the published models
 
 <p align="center">
