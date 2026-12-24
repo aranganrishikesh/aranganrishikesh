@@ -16,8 +16,22 @@
 
 - 🏗️ I design **HV/EHV substations and cable systems** in the UK: fault levels, cable ratings and sizing, and network studies.
 - 🛠️ I build **free, open-source tools** where I run into gaps. Power-systems data comes first, plus a few everyday utilities I wanted to exist.
-- 🔭 Right now I'm working on **ltds-check**, which checks the GB LTDS network models that DNOs publish in CIM.
+- 🔭 Right now I'm working on **[ltds-check](https://github.com/aranganrishikesh/ltds-check)**, which checks the network models that GB distribution network operators (DNOs) publish.
 - 🤝 If you work with LTDS or CIM data, at a DNO or on connections and studies, I'd love your feedback.
+
+### 🔍 Featured: ltds-check
+
+**Can you trust the network model you just downloaded?** GB DNOs now publish their networks in CIM format under the Long Term Development Statement (LTDS). ltds-check reads those files and reports on switchgear fault duty, demand headroom, fault levels, seasonal ratings, and which of the data is usable in a study.
+
+<p align="center">
+  <a href="https://aranganrishikesh.github.io/ltds-check/"><img src="https://img.shields.io/badge/Try_it_in_your_browser-F2A900?style=for-the-badge&labelColor=18211F" alt="Try it in your browser"></a>
+  <a href="https://github.com/aranganrishikesh/ltds-check"><img src="https://img.shields.io/badge/Code_and_docs-18211F?style=for-the-badge&logo=github&logoColor=white" alt="Code and docs"></a>
+</p>
+
+<p align="center">
+  <a href="https://aranganrishikesh.github.io/ltds-check/"><img src="https://raw.githubusercontent.com/aranganrishikesh/ltds-check/main/docs/report.png" width="540" alt="Part of an ltds-check report, showing charts of switchgear duty, demand and fault levels for an invented demo network"></a>
+  <br><sub>From the invented demo network. Nothing to install, and your files never leave your computer.</sub>
+</p>
 
 ### 🧰 Engineering tools
 
@@ -43,7 +57,7 @@ PowerFactory · ETAP · IPSA · PSCAD · CYMCAP · Cabelizer · AutoCAD · DIALu
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/github/v/tag/aranganrishikesh/ltds-check?style=flat-square&label=version&sort=semver" alt="version">
       <img src="https://img.shields.io/badge/licence-MIT-green?style=flat-square" alt="MIT">
-      <p>Engineering checks for the GB <b>LTDS</b> network models that DNOs publish in CIM. Point it at a download and get switchgear fault duty by substation, demand headroom, fault levels and data-quality problems.</p>
+      <p>Engineering checks for the GB <b>LTDS</b> network models that DNOs publish in CIM. Compares areas side by side, and today's network with the operator's future one. Runs on all four National Grid Electricity Distribution areas.</p>
       <sub>🔌 For network planners, connections engineers and anyone using LTDS data</sub>
     </td>
     <td width="50%" valign="top">
@@ -80,11 +94,12 @@ PowerFactory · ETAP · IPSA · PSCAD · CYMCAP · Cabelizer · AutoCAD · DIALu
 
 ### 🗺️ What's next
 
-- [ ] **ltds-check in the browser:** drop in a zip and get the report, with nothing to install
-- [ ] Support for every DNO's LTDS CIM data as it's published (UKPN, SSEN, SPEN, ENWL, NPg)
+- [x] **ltds-check in the browser:** drop in a zip and get the report, with nothing to install
+- [x] All four National Grid Electricity Distribution areas
 - [ ] `pip install ltds-check`: publish it on PyPI
-- [ ] Export to **pandapower**, so you can run your own studies from the published models
+- [ ] The other DNOs' LTDS models (UKPN, SSEN, SPEN, ENWL, NPg)
+- [ ] An independent IEC 60909 fault calculation, to cross-check the published fault levels
 
 <p align="center">
-  <sub>Found a bug or have an idea? Open an issue on any of the repos. ⭐ Stars help other engineers find these tools.</sub>
+  <sub>Tried ltds-check on another DNO's data? <a href="https://github.com/aranganrishikesh/ltds-check/issues">Tell me what happened</a>. ⭐ Stars help other engineers find these tools.</sub>
 </p>
